@@ -48,11 +48,11 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=subasmk&theme=dark&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=ThregaSree&theme=dark&hide_border=true"/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=subasmk&show_icons=true&theme=radical&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ThregaSree&show_icons=true&theme=radical&hide_border=true"/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subasmk&layout=compact&theme=radical&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThregaSree&layout=compact&theme=radical&hide_border=true"/>
 </p>
 
 ---
